@@ -17,10 +17,20 @@ Runs:
                             (title, summary, symptoms, config keys, error
                             codes) added to each section's index text
 
+Section size:
+  Sections longer than --max-words are split into overlapping windows, each
+  starting with the heading path. AI search pipelines cap chunk size the same
+  way. Use --max-words 0 to turn this off (the first run did).
+
+Metadata scope:
+  --meta-scope first  adds a page's front matter to its first section only
+  --meta-scope all    adds it to every section (the first run did this)
+
 Usage:
-  python scripts/run_test.py            # full run, writes results/
-  python scripts/run_test.py --check    # only confirms every gold answer
-                                        # exists somewhere in each doc set
+  python scripts/run_test.py --out results/run2   # full run
+  python scripts/run_test.py --check              # only confirms every gold
+                                                  # answer exists in each set
+  First run settings: --max-words 0 --meta-scope all
 """
 
 import argparse
@@ -33,6 +43,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 TOP_K = 3
+MAX_WORDS = 250
+OVERLAP = 50
+META_SCOPE = "first"
 
 
 def load_questions():
@@ -57,12 +70,26 @@ def chunk_markdown(path):
 
     def flush():
         text = "\n".join(buf).strip()
-        if text or stack:
-            heading_path = " > ".join(h for _, h in stack)
+        if not (text or stack):
+            return
+        heading_path = " > ".join(h for _, h in stack)
+        words = text.split(" ")
+        if MAX_WORDS and len(text.split()) > MAX_WORDS:
+            # Split on spaces only, so line breaks inside code survive.
+            windows, start = [], 0
+            while start < len(words):
+                windows.append(" ".join(words[start:start + MAX_WORDS]))
+                if start + MAX_WORDS >= len(words):
+                    break
+                start += MAX_WORDS - OVERLAP
+        else:
+            windows = [text]
+        for n, win in enumerate(windows):
+            label = heading_path + (f" (part {n + 1})" if len(windows) > 1 else "")
             chunks.append({
                 "page": path.name,
-                "heading": heading_path,
-                "body": (heading_path + "\n" + text).strip(),
+                "heading": label,
+                "body": (heading_path + "\n" + win).strip(),
                 "meta": meta,
             })
 
@@ -97,9 +124,10 @@ def meta_text(meta):
 def load_corpus(folder, with_meta):
     chunks = []
     for path in sorted((ROOT / folder).rglob("*.md")):
-        for c in chunk_markdown(path):
+        for n, c in enumerate(chunk_markdown(path)):
+            add_meta = with_meta and (META_SCOPE == "all" or n == 0)
             c["index_text"] = (meta_text(c["meta"]) + "\n" + c["body"]
-                               if with_meta else c["body"])
+                               if add_meta else c["body"])
             chunks.append(c)
     return chunks
 
@@ -173,44 +201,56 @@ def run(questions):
         chunks = load_corpus(folder, with_meta)
         for r_name, r_cls in RETRIEVERS:
             retriever = r_cls(chunks)
-            top1 = top3 = 0
+            top1 = top3 = page1 = 0
+            answer_pages = {}
+            for q in questions:
+                answer_pages[q["id"]] = {c["page"] for c in chunks
+                                         if is_hit(c["body"], q["gold"])}
             for q in questions:
                 ranked = retriever.rank(q["question"])
                 hits = [is_hit(chunks[i]["body"], q["gold"]) for i in ranked[:TOP_K]]
+                page_hit = chunks[ranked[0]]["page"] in answer_pages[q["id"]]
                 top1 += hits[0]
                 top3 += any(hits)
+                page1 += page_hit
                 detail.append({
                     "run": run_name, "retriever": r_name, "id": q["id"],
                     "top1_hit": hits[0], "top3_hit": any(hits),
+                    "page1_hit": page_hit,
                     "top3": [f'{chunks[i]["page"]} :: {chunks[i]["heading"]}'
                              for i in ranked[:TOP_K]],
                 })
             summary.append({"run": run_name, "retriever": r_name,
                             "sections": len(chunks), "questions": len(questions),
-                            "top1": top1, "top3": top3})
+                            "top1": top1, "top3": top3, "page1": page1})
     return summary, detail
 
 
 def main():
+    global MAX_WORDS, META_SCOPE
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--max-words", type=int, default=MAX_WORDS)
+    ap.add_argument("--meta-scope", choices=["first", "all"], default=META_SCOPE)
+    ap.add_argument("--out", default="results/latest")
     args = ap.parse_args()
+    MAX_WORDS, META_SCOPE = args.max_words, args.meta_scope
     questions = load_questions()
     if not check(questions):
         sys.exit(1)
     if args.check:
         return
     summary, detail = run(questions)
-    out = ROOT / "results"
-    out.mkdir(exist_ok=True)
+    out = ROOT / args.out
+    out.mkdir(parents=True, exist_ok=True)
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
     (out / "per_question.json").write_text(json.dumps(detail, indent=2))
     n = len(questions)
-    lines = ["| Doc set | Retriever | Sections | Right section ranked 1st | Right section in top 3 |",
-             "|---|---|---|---|---|"]
+    lines = ["| Doc set | Retriever | Sections | Right page ranked 1st | Right section ranked 1st | Right section in top 3 |",
+             "|---|---|---|---|---|---|"]
     for s in summary:
         lines.append(f'| {s["run"]} | {s["retriever"]} | {s["sections"]} | '
-                     f'{s["top1"]} of {n} | {s["top3"]} of {n} |')
+                     f'{s["page1"]} of {n} | {s["top1"]} of {n} | {s["top3"]} of {n} |')
     table = "\n".join(lines)
     (out / "summary.md").write_text(table + "\n")
     print(table)
