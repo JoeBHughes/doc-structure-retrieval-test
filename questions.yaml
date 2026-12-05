@@ -1,0 +1,108 @@
+# 20 questions an app developer might ask about DRM, networking, and errors
+# in Shaka Player. Written from the ORIGINAL docs and committed before any
+# restructuring began. Do not edit after the first commit.
+#
+# Scoring: a retrieved chunk counts as a hit if it contains every phrase in
+# at least one of the "gold" phrase sets (case-insensitive).
+# Phrasing mixes error codes, config names, and plain symptom descriptions,
+# because real questions arrive in all three forms.
+
+- id: q01
+  question: Video won't play and I get error code 6001 when testing on my dev server over http.
+  gold: [["localhost", "https"]]
+  source: faq.md, drm-config.md
+
+- id: q02
+  question: How do I tell the player which license server URL to use for Widevine and PlayReady?
+  gold: [["com.widevine.alpha", "com.microsoft.playready", "servers"]]
+  source: drm-config.md
+
+- id: q03
+  question: How can I force hardware-backed DRM so content only plays on secure devices?
+  gold: [["HW_SECURE_ALL"]]
+  source: drm-config.md
+
+- id: q04
+  question: Which robustness strings can I use for PlayReady?
+  gold: [["3000", "2000", "150"]]
+  source: drm-config.md
+
+- id: q05
+  question: Our license proxy needs a bearer token in a header. How do I add headers to license requests?
+  gold: [["registerRequestFilter", "request.headers"], ["headers", "advanced", "com.widevine.alpha", "customHeader1"]]
+  source: license-server-auth.md, drm-config.md
+
+- id: q06
+  question: My auth token expires mid-session and license requests start failing with 401. How do I refresh it?
+  gold: [["request.attempt", "getAuthToken"]]
+  source: license-server-auth.md
+
+- id: q07
+  question: How do I fetch a token from my auth service before the license request goes out?
+  gold: [["authTokenServer", "Promise"]]
+  source: license-server-auth.md
+
+- id: q08
+  question: The license server uses cookies for auth, but the request still fails even though the cookie is set.
+  gold: [["allowCrossSiteCredentials"]]
+  source: license-server-auth.md
+
+- id: q09
+  question: The player says the server certificate is invalid. Which certificate am I supposed to give it?
+  gold: [["DRM provider", "binary"]]
+  source: faq.md
+
+- id: q10
+  question: The license response gets rejected and I can see the server is sending back JSON.
+  gold: [["unwrap"]]
+  source: faq.md
+
+- id: q11
+  question: How do I cut out a round trip to the license server when starting Widevine playback?
+  gold: [["serverCertificate"]]
+  source: widevine-service-certs.md
+
+- id: q12
+  question: Why does it take so long for quality to go up to HD after the network gets better?
+  gold: [["defaultBandwidthEstimate"], ["bufferingGoal", "AbrManager"]]
+  source: faq.md, network-and-buffering-config.md
+
+- id: q13
+  question: How long does the player wait between retries when segment downloads fail?
+  gold: [["baseDelay", "backoffFactor"]]
+  source: network-and-buffering-config.md
+
+- id: q14
+  question: How do I keep less video in memory behind the playhead on low-memory TVs?
+  gold: [["bufferBehind", "memory"]]
+  source: network-and-buffering-config.md
+
+- id: q15
+  question: Startup takes too long. Which setting controls how much video has to load before playback begins?
+  gold: [["rebufferingGoal", "startup"]]
+  source: network-and-buffering-config.md
+
+- id: q16
+  question: My live DASH stream sits buffering forever and never plays.
+  gold: [["clockSyncUri"]]
+  source: faq.md
+
+- id: q17
+  question: Segment requests fail when the video files are hosted on a CDN on a different domain.
+  gold: [["Access-Control-Allow-Headers", "Range"]]
+  source: faq.md, network-and-buffering-config.md
+
+- id: q18
+  question: How do I stop the player from retrying when a VOD manifest returns 404?
+  gold: [["preventDefault", "404"]]
+  source: errors.md
+
+- id: q19
+  question: How do I tell fatal errors apart from ones where playback can keep going?
+  gold: [["Severity.CRITICAL"]]
+  source: errors.md
+
+- id: q20
+  question: Can we reuse a stored license for online playback so we don't request a new license every time?
+  gold: [["persistentSessionsMetadata"]]
+  source: drm-config.md
