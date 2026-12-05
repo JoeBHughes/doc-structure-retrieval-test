@@ -1,0 +1,46 @@
+# Front matter every page must carry. An automated script
+# (scripts/validate.py) checks each page against this file.
+
+fields:
+  title:
+    required: true
+    rule: Task titles start with a verb. Troubleshooting titles name the symptom.
+  content_type:
+    required: true
+    allowed: [concept, task, reference, troubleshooting]
+  summary:
+    required: true
+    rule: One sentence that answers the page's main question. No "This page describes".
+  product_area:
+    required: true
+    allowed: [drm, networking, buffering, error-handling, platform]
+  audience:
+    required: true
+    allowed: [app-developer, video-ops]
+  owner:
+    required: true
+    rule: A role or team, never a single person's name, so ownership survives reorgs.
+  last_reviewed:
+    required: true
+    rule: ISO date (YYYY-MM-DD).
+  review_every_days:
+    required: true
+    rule: 90 for troubleshooting, 180 for everything else.
+  source_pages:
+    required: true
+    rule: The original pages this content came from, for traceability.
+  symptoms:
+    required_for: [troubleshooting]
+    rule: How a developer would describe the problem in their own words.
+  config_keys:
+    required: false
+    rule: Every player.configure() key the page explains.
+  error_codes:
+    required: false
+    rule: Numeric Shaka error codes the page explains.
+  key_systems:
+    required: false
+    allowed: [widevine, playready, fairplay, clearkey]
+  related:
+    required: false
+    rule: File names of pages a reader needs next.
