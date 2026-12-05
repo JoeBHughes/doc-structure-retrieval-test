@@ -1,0 +1,8 @@
+This repository contains documentation from the Shaka Player project
+(https://github.com/shaka-project/shaka-player), Copyright Google LLC and
+Shaka Player contributors, licensed under the Apache License 2.0.
+
+The files in original/ are unmodified copies from commit d600553 (December 4, 2026).
+The files in restructured/ are modified versions of those files. Changes include
+new page structure, front matter metadata, rewritten prose, merged duplicate
+content, and two code fixes listed in DECISIONS.md.

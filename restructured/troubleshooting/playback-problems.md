@@ -37,7 +37,7 @@ If your encoder drifts, fix the drift at the encoder. See [#999](https://github.
 When `AbrManager` decides to switch, the player keeps what it has already buffered. So the old quality plays until the buffer runs out. Two changes help:
 
 - Lower `streaming.bufferingGoal` so less old video sits in the buffer. See [Tune buffering](tune-buffering.md).
-- Raise `abr.defaultBandwidthEstimate`. The player can need up to 2 segments to estimate bandwidth. With 10-second segments, that's 20 seconds of low quality before the first decision. If you can't shorten segments in your library, this setting controls the first choices.
+- Adjust `abr.defaultBandwidthEstimate`. The player can need up to 2 segments to estimate bandwidth. With 10-second segments, that's 20 seconds of low quality before the first decision. If you can't shorten segments in your library, this setting controls the first choices.
 
 ## Decoder errors, VIDEO_ERROR, or error 3016
 
