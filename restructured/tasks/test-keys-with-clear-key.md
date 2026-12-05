@@ -15,6 +15,8 @@ related: [how-drm-playback-works.md]
 
 # Test your content keys with Clear Key
 
+Set drm.clearKeys to a map of hex key IDs to hex keys to force Clear Key decryption and confirm your keys are correct, or point drm.servers at a Clear Key license server.
+
 Clear Key is a key system every EME browser must support. It decrypts CENC content with unencrypted keys, which makes it useful for debugging and integration tests. When the source page was written (April 2016), only Chrome and Firefox had it.
 
 ## Force Clear Key with known keys

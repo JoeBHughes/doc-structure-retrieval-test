@@ -1,0 +1,56 @@
+[
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "sections": 44,
+    "questions": 20,
+    "top1": 14,
+    "top3": 19,
+    "page1": 16
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "sections": 44,
+    "questions": 20,
+    "top1": 1,
+    "top3": 7,
+    "page1": 7
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "sections": 73,
+    "questions": 20,
+    "top1": 15,
+    "top3": 18,
+    "page1": 18
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "sections": 73,
+    "questions": 20,
+    "top1": 4,
+    "top3": 5,
+    "page1": 6
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "sections": 73,
+    "questions": 20,
+    "top1": 10,
+    "top3": 17,
+    "page1": 18
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "sections": 73,
+    "questions": 20,
+    "top1": 5,
+    "top3": 6,
+    "page1": 10
+  }
+]

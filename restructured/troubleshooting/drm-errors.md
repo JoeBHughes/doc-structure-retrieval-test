@@ -23,6 +23,8 @@ related: [authenticate-license-requests.md, require-drm-security-level.md, netwo
 
 # Fix DRM and license errors
 
+Most DRM errors come from an insecure origin (6001), a rejected or unauthenticated license request (6007), the wrong service certificate (6004), or a wrapped license response (6008).
+
 Find your error code or symptom below. Each section starts with the most common cause.
 
 ## Error 6001 REQUESTED_KEY_SYSTEM_CONFIG_UNAVAILABLE: protected content won't start

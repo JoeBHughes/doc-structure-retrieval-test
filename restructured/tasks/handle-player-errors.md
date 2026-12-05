@@ -17,6 +17,8 @@ related: [tune-network-retries.md, drm-errors.md, network-errors.md]
 
 # Handle player errors
 
+Listen for the player's error event and catch errors from player.load(), then check error.severity against Severity.CRITICAL to tell fatal errors from recoverable ones.
+
 Shaka Player throws two kinds of errors: native JavaScript `Error` objects, which mean an unhandled crash, and `shaka.util.Error` objects. Each `shaka.util.Error` has a severity.
 
 ## Tell fatal errors from recoverable ones

@@ -50,6 +50,9 @@ def main():
                 for v in values:
                     if v not in allowed:
                         problems.append(f"{rel}: {field} '{v}' not in {allowed}")
+        body = page.read_text().split("\n---\n", 1)[1].lstrip("\n").split("\n", 1)[1]
+        if meta.get("summary") and not body.lstrip("\n").startswith(str(meta["summary"]).strip()):
+            problems.append(f"{rel}: first paragraph is not the summary (answer-first rule)")
         for other in meta.get("related", []) or []:
             if other not in names:
                 problems.append(f"{rel}: related page {other} does not exist")

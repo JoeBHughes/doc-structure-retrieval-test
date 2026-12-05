@@ -20,6 +20,8 @@ related: [tune-network-retries.md, drm-errors.md]
 
 # Fix network and request errors
 
+Request failures usually come from missing CORS headers on a different origin, mixed http and https content, file:// URLs in a browser, or timestamps too large for JavaScript numbers.
+
 Browsers limit what a web page can fetch. Most request failures come from those limits.
 
 ## Error 1002 HTTP_ERROR: the browser rejected the request

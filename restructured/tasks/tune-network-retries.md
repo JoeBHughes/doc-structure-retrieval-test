@@ -17,6 +17,8 @@ related: [handle-player-errors.md]
 
 # Tune network retries
 
+Each request type has its own retryParameters, and the wait between retries starts at baseDelay and multiplies by backoffFactor each time, with fuzzFactor adding randomness.
+
 Shaka Player retries failed requests. Manifest, license, and segment requests each have their own retry settings, so you can retry a failed license request differently from a failed segment request.
 
 ## Where retry settings live

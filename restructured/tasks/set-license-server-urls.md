@@ -15,6 +15,8 @@ related: [how-drm-playback-works.md, authenticate-license-requests.md]
 
 # Set license server URLs
 
+Set drm.servers in player.configure() to a map of key system IDs to license server URLs, and the player can play protected content.
+
 Set `drm.servers` to an object that maps each key system ID to its license server URL. Do this before you call `player.load()`.
 
 ## Configure Widevine and PlayReady license servers

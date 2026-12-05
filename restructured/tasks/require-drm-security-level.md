@@ -16,6 +16,8 @@ related: [drm-robustness-values.md]
 
 # Require a DRM security level or HDCP version
 
+Set videoRobustness and audioRobustness under drm.advanced to require hardware or software security, and set drm.minHdcpVersion to require a minimum HDCP version.
+
 Robustness sets how securely the key system must handle content. Set it per key system under `drm.advanced`. Leave it at the default unless your content requires a specific level.
 
 ## Require hardware security for Widevine

@@ -15,6 +15,8 @@ related: [drm-errors.md]
 
 # Preload a Widevine service certificate
 
+Set serverCertificate or serverCertificateUri under drm.advanced for Widevine to remove one round trip to the license server per session.
+
 Preloading the Widevine service certificate removes one round trip to your license server or proxy per session. Set it before you call `player.load()`. The setting persists across later `load()` calls on the same `shaka.Player` instance.
 
 ## Provide the certificate directly

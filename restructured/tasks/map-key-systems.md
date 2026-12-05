@@ -15,6 +15,8 @@ related: [how-drm-playback-works.md]
 
 # Map manifests to a different key system
 
+Use manifest.dash.keySystemsByURI to map DASH scheme URIs to key systems, or drm.keySystemsMapping to swap one key system for another, such as PlayReady for PlayReady recommendation.
+
 You can change which key system the player uses for a manifest in two ways.
 
 ## Map DASH scheme URIs to key systems

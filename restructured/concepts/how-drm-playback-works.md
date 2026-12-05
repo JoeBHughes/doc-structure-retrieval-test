@@ -14,6 +14,8 @@ related: [set-license-server-urls.md, map-key-systems.md]
 
 # How DRM playback works in Shaka Player
 
+Shaka Player plays clear content by default and plays protected content once you give it a license server URL, using whichever key system the browser supports first.
+
 Shaka Player plays only clear content until you configure DRM. To play protected content, the app tells the player one thing: the URL of each license server.
 
 ## DRM needs a secure origin

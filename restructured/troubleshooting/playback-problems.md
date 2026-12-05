@@ -22,6 +22,8 @@ related: [tune-buffering.md, network-errors.md]
 
 # Fix playback problems
 
+Live streams that never play usually need clock sync, slow switches to HD come from buffered low-quality video and segment length, and decoder errors usually mean bad content.
+
 Find your symptom below. Each section starts with the most common cause.
 
 ## Live DASH stream buffers forever or doesn't play

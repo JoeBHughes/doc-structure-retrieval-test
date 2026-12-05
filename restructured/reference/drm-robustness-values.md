@@ -15,6 +15,8 @@ related: [require-drm-security-level.md]
 
 # DRM robustness values
 
+Widevine accepts five SW_SECURE and HW_SECURE strings, PlayReady accepts 3000, 2000, and 150, and FairPlay takes an empty string.
+
 Each key system uses its own robustness strings. Pass them in `videoRobustness` and `audioRobustness` under `drm.advanced`.
 
 ## Robustness values by key system

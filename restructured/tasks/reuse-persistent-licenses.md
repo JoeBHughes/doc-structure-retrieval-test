@@ -15,6 +15,8 @@ related: [how-drm-playback-works.md]
 
 # Reuse persistent licenses for online playback
 
+Start DRM sessions as persistent-license, save the session metadata, and pass it back in drm.persistentSessionsMetadata so the player only requests a license when keys are missing.
+
 If your DRM provider delivers persistent licenses, you can reuse a stored license session the next time a user plays the same video. The player then requests a license only if keys are missing.
 
 Persistent licenses don't work on every device. Test on your target devices first.

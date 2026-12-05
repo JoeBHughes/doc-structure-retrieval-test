@@ -18,6 +18,8 @@ related: [playback-problems.md]
 
 # Tune buffering
 
+bufferingGoal sets how far ahead the player buffers, rebufferingGoal sets how much must load before playback starts or resumes, and bufferBehind sets how much stays in memory behind the playhead.
+
 Three settings under `streaming` control buffering. All three are in seconds. The defaults are conservative, so tune them for your app.
 
 ## Buffering settings

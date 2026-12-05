@@ -21,6 +21,8 @@ related: [set-license-server-urls.md, drm-errors.md]
 
 # Authenticate license requests
 
+Add credentials to license requests with a header config or a request filter, use an async filter to fetch a token first, and refresh the token in the filter when a retry follows a 401.
+
 If the license server needs credentials, add them to each license request. Without them, the request fails with `LICENSE_REQUEST_FAILED` (error 6007) and HTTP status `401 (Unauthorized)`, and playback hangs when it reaches the encrypted part of the stream.
 
 The examples use a Widevine test proxy, so follow along in Chrome on `localhost` or `https`.

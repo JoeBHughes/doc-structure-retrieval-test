@@ -19,6 +19,8 @@ related: [playback-problems.md]
 
 # Platform and build support
 
+Shaka Player dropped IE11 after v3.1, plays HLS on iOS through Apple's native player, can't be a Vue reactive object, and reaches ajax.googleapis.com a day or two after each GitHub release.
+
 ## Support by platform
 
 | Platform | Support |

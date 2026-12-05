@@ -1,0 +1,1562 @@
+[
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q01",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 2)",
+      "faq.md :: Frequently Asked Questions (part 5)",
+      "faq.md :: Frequently Asked Questions (part 1)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q02",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-config.md :: DRM Configuration > License Servers",
+      "drm-config.md :: DRM Configuration > Choosing a Key System",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q03",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 2)",
+      "drm-config.md :: DRM Configuration > License Servers",
+      "drm-config.md :: DRM Configuration > Clear Key"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q04",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 2)",
+      "drm-config.md :: DRM Configuration > Robustness > PlayReady",
+      "drm-config.md :: DRM Configuration > Robustness"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q05",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "license-server-auth.md :: License Server Authentication > Asynchronous Credentials (part 1)",
+      "license-server-auth.md :: License Server Authentication > Header authentication",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q06",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "license-server-auth.md :: License Server Authentication > Asynchronous Credentials (part 1)",
+      "license-server-auth.md :: License Server Authentication > Error handling",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q07",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "widevine-service-certs.md :: Widevine Service Certificates",
+      "license-server-auth.md :: License Server Authentication > Error handling",
+      "license-server-auth.md :: License Server Authentication > Asynchronous Credentials (part 1)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q08",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "license-server-auth.md :: License Server Authentication > Cookie Authentication",
+      "license-server-auth.md :: License Server Authentication > Always Sending Credentials",
+      "license-server-auth.md :: License Server Authentication > Asynchronous Credentials (part 1)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q09",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 3)",
+      "faq.md :: Frequently Asked Questions (part 2)",
+      "widevine-service-certs.md :: Widevine Service Certificates"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q10",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 3)",
+      "faq.md :: Frequently Asked Questions (part 2)",
+      "faq.md :: Frequently Asked Questions (part 1)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q11",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "widevine-service-certs.md :: Widevine Service Certificates",
+      "drm-config.md :: DRM Configuration > Re-use persistent license DRM for online playback",
+      "faq.md :: Frequently Asked Questions (part 5)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q12",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 3)",
+      "faq.md :: Frequently Asked Questions (part 4)",
+      "faq.md :: Frequently Asked Questions (part 7)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q13",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Networking Configuration (part 1)",
+      "errors.md :: Error Handling > Custom Handling of Retries",
+      "faq.md :: Frequently Asked Questions (part 3)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q14",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 4)",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q15",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "drm-config.md :: DRM Configuration > Robustness",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 4)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q16",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 1)",
+      "faq.md :: Frequently Asked Questions (part 6)",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q17",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Networking Configuration (part 1)",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Server Considerations",
+      "faq.md :: Frequently Asked Questions (part 3)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q18",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "errors.md :: Error Handling > Custom Handling of Retries",
+      "faq.md :: Frequently Asked Questions (part 4)",
+      "faq.md :: Frequently Asked Questions (part 7)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q19",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "errors.md :: Error Handling > Listening To and Handling Errors",
+      "faq.md :: Frequently Asked Questions (part 4)",
+      "faq.md :: Frequently Asked Questions (part 5)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "keyword",
+    "id": "q20",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-config.md :: DRM Configuration > Re-use persistent license DRM for online playback",
+      "faq.md :: Frequently Asked Questions (part 5)",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Networking Configuration (part 1)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q01",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "faq.md :: Frequently Asked Questions (part 6)",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "license-server-auth.md :: License Server Authentication > Always Sending Credentials"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q02",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q03",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "drm-config.md :: DRM Configuration > Robustness",
+      "drm-config.md :: DRM Configuration > Robustness > Other key-systems"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q04",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "drm-config.md :: DRM Configuration > Robustness",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Server Considerations"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q05",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "faq.md :: Frequently Asked Questions (part 6)",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q06",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q07",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 3)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q08",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "drm-config.md :: DRM Configuration > Robustness"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q09",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 3)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q10",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 3)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q11",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q12",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q13",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q14",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "faq.md :: Frequently Asked Questions (part 6)",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q15",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q16",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q17",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Server Considerations",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q18",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q19",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration",
+      "faq.md :: Frequently Asked Questions (part 6)"
+    ]
+  },
+  {
+    "run": "original",
+    "retriever": "semantic",
+    "id": "q20",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering and Adaptation",
+      "drm-config.md :: DRM Configuration > Robustness",
+      "network-and-buffering-config.md :: Network and Buffering Configuration > Buffering Configuration"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q01",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-errors.md :: Fix DRM and license errors > Error 6001 REQUESTED_KEY_SYSTEM_CONFIG_UNAVAILABLE: protected content won't start",
+      "authenticate-license-requests.md :: Authenticate license requests > Send cookies cross-origin",
+      "handle-player-errors.md :: Handle player errors > Stop retries for errors that won't fix themselves"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q02",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "set-license-server-urls.md :: Set license server URLs > Configure Widevine and PlayReady license servers",
+      "set-license-server-urls.md :: Set license server URLs",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with config"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q03",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > DRM needs a secure origin",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q04",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-robustness-values.md :: DRM robustness values",
+      "map-key-systems.md :: Map manifests to a different key system",
+      "drm-robustness-values.md :: DRM robustness values > PlayReady limits"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q05",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with config",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with a request filter"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q06",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "authenticate-license-requests.md :: Authenticate license requests > Refresh an expired token after a 401",
+      "authenticate-license-requests.md :: Authenticate license requests > Fetch a token before the license request"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q07",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests > Fetch a token before the license request",
+      "authenticate-license-requests.md :: Authenticate license requests > Refresh an expired token after a 401",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with a request filter"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q08",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests > Send cookies cross-origin",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth parameter to the URL"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q09",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "preload-widevine-service-certificate.md :: Preload a Widevine service certificate > Let the player fetch the certificate",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "preload-widevine-service-certificate.md :: Preload a Widevine service certificate"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q10",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-errors.md :: Fix DRM and license errors > Error 6008 LICENSE_RESPONSE_REJECTED: the response isn't a valid license",
+      "drm-errors.md :: Fix DRM and license errors > Error 6007 LICENSE_REQUEST_FAILED: the license server rejected the request",
+      "drm-errors.md :: Fix DRM and license errors"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q11",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "preload-widevine-service-certificate.md :: Preload a Widevine service certificate",
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with config"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q12",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD",
+      "tune-buffering.md :: Tune buffering > Make quality changes show sooner",
+      "tune-network-retries.md :: Tune network retries > Where retry settings live"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q13",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-network-retries.md :: Tune network retries",
+      "tune-network-retries.md :: Tune network retries > How long the player waits between retries",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > How the player picks a key system"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q14",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering > Use less memory behind the playhead",
+      "tune-buffering.md :: Tune buffering > Buffering settings",
+      "tune-buffering.md :: Tune buffering"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q15",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering > Buffering settings",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD",
+      "tune-buffering.md :: Tune buffering"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q16",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems > Live DASH stream buffers forever or doesn't play",
+      "playback-problems.md :: Fix playback problems",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q17",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-errors.md :: Fix network and request errors > Requests to a CDN or another domain fail (CORS)",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "network-errors.md :: Fix network and request errors > Requests fail on an https site (mixed content)"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q18",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "handle-player-errors.md :: Handle player errors > Stop retries for errors that won't fix themselves",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > How the player picks a key system",
+      "network-errors.md :: Fix network and request errors > Error 1000 UNSUPPORTED_SCHEME when loading from file://"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q19",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "handle-player-errors.md :: Handle player errors > Tell fatal errors from recoverable ones",
+      "handle-player-errors.md :: Handle player errors",
+      "tune-buffering.md :: Tune buffering > Buffering settings"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "keyword",
+    "id": "q20",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-network-retries.md :: Tune network retries",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback > Start sessions as persistent-license"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q01",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "handle-player-errors.md :: Handle player errors",
+      "playback-problems.md :: Fix playback problems",
+      "drm-errors.md :: Fix DRM and license errors > Error 6008 LICENSE_RESPONSE_REJECTED: the response isn't a valid license"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q02",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q03",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "test-keys-with-clear-key.md :: Test your content keys with Clear Key",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q04",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "require-drm-security-level.md :: Require a DRM security level or HDCP version",
+      "map-key-systems.md :: Map manifests to a different key system",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q05",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q06",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q07",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-buffering.md :: Tune buffering",
+      "tune-network-retries.md :: Tune network retries"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q08",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-buffering.md :: Tune buffering",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q09",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q10",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q11",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "playback-problems.md :: Fix playback problems",
+      "tune-buffering.md :: Tune buffering"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q12",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD",
+      "tune-buffering.md :: Tune buffering",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q13",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > How the player picks a key system",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q14",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "tune-buffering.md :: Tune buffering > Use less memory behind the playhead",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q15",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "playback-problems.md :: Fix playback problems",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q16",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems",
+      "platform-support.md :: Platform and build support",
+      "tune-buffering.md :: Tune buffering"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q17",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "network-errors.md :: Fix network and request errors",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q18",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "playback-problems.md :: Fix playback problems",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q19",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "playback-problems.md :: Fix playback problems",
+      "tune-buffering.md :: Tune buffering",
+      "handle-player-errors.md :: Handle player errors"
+    ]
+  },
+  {
+    "run": "restructured",
+    "retriever": "semantic",
+    "id": "q20",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-network-retries.md :: Tune network retries",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q01",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-errors.md :: Fix DRM and license errors",
+      "drm-errors.md :: Fix DRM and license errors > Error 6001 REQUESTED_KEY_SYSTEM_CONFIG_UNAVAILABLE: protected content won't start",
+      "authenticate-license-requests.md :: Authenticate license requests > Send cookies cross-origin"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q02",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "set-license-server-urls.md :: Set license server URLs",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player",
+      "handle-player-errors.md :: Handle player errors"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q03",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > DRM needs a secure origin",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q04",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-robustness-values.md :: DRM robustness values",
+      "map-key-systems.md :: Map manifests to a different key system",
+      "drm-robustness-values.md :: DRM robustness values > PlayReady limits"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q05",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with a request filter",
+      "authenticate-license-requests.md :: Authenticate license requests > Add an auth header with config"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q06",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "authenticate-license-requests.md :: Authenticate license requests > Refresh an expired token after a 401",
+      "authenticate-license-requests.md :: Authenticate license requests > Fetch a token before the license request"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q07",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests > Fetch a token before the license request",
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "authenticate-license-requests.md :: Authenticate license requests > Refresh an expired token after a 401"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q08",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests > Send cookies cross-origin",
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q09",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": false,
+    "top3": [
+      "preload-widevine-service-certificate.md :: Preload a Widevine service certificate > Let the player fetch the certificate",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "preload-widevine-service-certificate.md :: Preload a Widevine service certificate"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q10",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-errors.md :: Fix DRM and license errors > Error 6008 LICENSE_RESPONSE_REJECTED: the response isn't a valid license",
+      "drm-errors.md :: Fix DRM and license errors",
+      "drm-errors.md :: Fix DRM and license errors > Error 6007 LICENSE_REQUEST_FAILED: the license server rejected the request"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q11",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "preload-widevine-service-certificate.md :: Preload a Widevine service certificate",
+      "set-license-server-urls.md :: Set license server URLs",
+      "authenticate-license-requests.md :: Authenticate license requests"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q12",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD",
+      "tune-buffering.md :: Tune buffering > Make quality changes show sooner"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q13",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-network-retries.md :: Tune network retries",
+      "tune-network-retries.md :: Tune network retries > How long the player waits between retries",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > How the player picks a key system"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q14",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "tune-buffering.md :: Tune buffering > Use less memory behind the playhead",
+      "tune-buffering.md :: Tune buffering > Buffering settings"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q15",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "tune-buffering.md :: Tune buffering > Buffering settings",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q16",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems",
+      "playback-problems.md :: Fix playback problems > Live DASH stream buffers forever or doesn't play",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q17",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "network-errors.md :: Fix network and request errors",
+      "network-errors.md :: Fix network and request errors > Requests to a CDN or another domain fail (CORS)",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q18",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "handle-player-errors.md :: Handle player errors > Stop retries for errors that won't fix themselves",
+      "handle-player-errors.md :: Handle player errors",
+      "authenticate-license-requests.md :: Authenticate license requests"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q19",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "handle-player-errors.md :: Handle player errors > Tell fatal errors from recoverable ones",
+      "handle-player-errors.md :: Handle player errors",
+      "tune-buffering.md :: Tune buffering > Buffering settings"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "keyword",
+    "id": "q20",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback > Start sessions as persistent-license",
+      "authenticate-license-requests.md :: Authenticate license requests > Fetch a token before the license request"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q01",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "platform-support.md :: Platform and build support",
+      "handle-player-errors.md :: Handle player errors",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q02",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "platform-support.md :: Platform and build support",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q03",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q04",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "require-drm-security-level.md :: Require a DRM security level or HDCP version",
+      "map-key-systems.md :: Map manifests to a different key system",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q05",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "authenticate-license-requests.md :: Authenticate license requests",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "network-errors.md :: Fix network and request errors"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q06",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-network-retries.md :: Tune network retries"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q07",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-buffering.md :: Tune buffering",
+      "tune-network-retries.md :: Tune network retries"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q08",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-buffering.md :: Tune buffering",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q09",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q10",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "tune-network-retries.md :: Tune network retries",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q11",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "platform-support.md :: Platform and build support",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "tune-buffering.md :: Tune buffering"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q12",
+    "top1_hit": false,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q13",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-network-retries.md :: Tune network retries",
+      "how-drm-playback-works.md :: How DRM playback works in Shaka Player > How the player picks a key system",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q14",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "tune-buffering.md :: Tune buffering > Use less memory behind the playhead",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q15",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "playback-problems.md :: Fix playback problems",
+      "playback-problems.md :: Fix playback problems > Quality takes a long time to switch to HD"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q16",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "playback-problems.md :: Fix playback problems",
+      "tune-buffering.md :: Tune buffering",
+      "platform-support.md :: Platform and build support"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q17",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": true,
+    "top3": [
+      "network-errors.md :: Fix network and request errors",
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q18",
+    "top1_hit": false,
+    "top3_hit": false,
+    "page1_hit": false,
+    "top3": [
+      "tune-buffering.md :: Tune buffering",
+      "handle-player-errors.md :: Handle player errors",
+      "platform-support.md :: Platform and build support"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q19",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "handle-player-errors.md :: Handle player errors",
+      "platform-support.md :: Platform and build support",
+      "playback-problems.md :: Fix playback problems"
+    ]
+  },
+  {
+    "run": "restructured+metadata",
+    "retriever": "semantic",
+    "id": "q20",
+    "top1_hit": true,
+    "top3_hit": true,
+    "page1_hit": true,
+    "top3": [
+      "reuse-persistent-licenses.md :: Reuse persistent licenses for online playback",
+      "drm-errors.md :: Fix DRM and license errors > Error 6004 INVALID_SERVER_CERTIFICATE: the certificate is wrong",
+      "network-errors.md :: Fix network and request errors"
+    ]
+  }
+]
