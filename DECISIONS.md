@@ -6,10 +6,10 @@ This file records what I chose, why, and what I left out. A docs team inheriting
 
 I used concept, task, reference, and troubleshooting.
 
-- Concept explains how something works. A reader comes to understand.
-- Task walks through one goal. Titles start with a verb ("Set license server URLs").
-- Reference holds lookup data, mostly tables. Readers scan it.
-- Troubleshooting starts from a symptom or error code. Titles name the symptom.
+- **Concept** explains how something works. A reader comes to understand.
+- **Task** walks through one goal. Titles start with a verb ("Set license server URLs").
+- **Reference** holds lookup data, mostly tables. Readers scan it.
+- **Troubleshooting** starts from a symptom or error code. Titles name the symptom.
 
 Why these four: each matches a different reader intent, and each intent needs a different page shape. They also map cleanly to DITA's core types, so a team already trained on structured authoring has nothing new to learn.
 
